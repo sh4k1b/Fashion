@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gift Card Detail</title>
+    <link rel="stylesheet" href="gift-detail.css" />
+  </head>
+  <body>
+    <div class="gift-detail-container">
+      <div class="image-section">
+        <img id="giftImg" alt="Gift Card Image" />
+      </div>
+
+      <div class="info-section">
+        <h1 id="giftTitle"></h1>
+        <p id="giftPrice"></p>
+        <p class="availability">In Stock</p>
+
+        <label for="quantity">Quantity:</label>
+        <select id="quantity">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+
+        <div class="actions">
+          <button id="addcart">Add Cart</button>
+          <button id="buyNow">Buy Now</button>
+        </div>
+
+        <p class="seller">Ships from: <b>Fashion.com</b></p>
+        <p class="seller">Sold by: <b>Fashion.com</b></p>
+        <p class="returns">Returns: <b>This item is non-returnable</b></p>
+        <p class="secure">Payment: <b>Secure transaction</b></p>
+      </div>
+    </div>
+
+    <script src="gift-detail.js"></script>
+  </body>
+</html>

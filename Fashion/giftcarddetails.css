@@ -1,0 +1,168 @@
+/* ---------- Layout ---------- */
+#giftDetailMain {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-size: 22px;
+  color: #111827;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #111827;
+}
+
+/* ---------- Rating & Badge ---------- */
+.rating {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffd700;
+  color: #111;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+/* ---------- Occasion Buttons ---------- */
+.occasion-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.occasion-buttons button {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #f3f4f6;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 13px;
+}
+
+.occasion-buttons button:hover {
+  background: #e2e8f0;
+}
+
+.occasion-buttons button.selected {
+  border: 2px solid #ffb347;
+  background: #fff7e6;
+}
+
+/* ---------- Gift Designs ---------- */
+.gift-designs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gift-designs img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.gift-designs img.selected {
+  border: 2px solid #ffb347;
+}
+
+/* ---------- Amount Buttons ---------- */
+.amount-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.amount-buttons button {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.amount-buttons button:hover {
+  background: #e2e8f0;
+}
+
+.amount-buttons button.selected {
+  border: 2px solid #ffb347;
+  background: #fff7e6;
+}
+
+/* ---------- Inputs & Select ---------- */
+input,
+select,
+textarea {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ---------- Buy Button ---------- */
+#buyGift {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background: #ffb347;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#buyGift:hover {
+  background: #e68a00;
+}
+
+/* ---------- Product Details ---------- */
+#giftDetailMain ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #555;
+}
+
+#giftDetailMain ul li {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .gift-designs {
+    justify-content: flex-start;
+  }
+
+  .amount-buttons,
+  .occasion-buttons {
+    flex-wrap: wrap;
+  }
+}

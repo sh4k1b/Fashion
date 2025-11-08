@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details</title>
+    <link rel="stylesheet" href="product-detail.css" />
+  </head>
+  <body>
+    <div class="product-detail-container">
+      <div class="image-section">
+        <img id="productImg" alt="Product Image" />
+      </div>
+
+      <div class="info-section">
+        <h1 id="productTitle"></h1>
+        <p class="rating" id="productRating"></p>
+        <p class="price" id="productPrice"></p>
+        <p class="availability">In Stock</p>
+
+        <label for="quantity">Quantity:</label>
+        <select id="quantity">
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4</option>
+          <option>5</option>
+        </select>
+
+        <div class="actions">
+          <button id="addcart">Add Cart</button>
+          <button id="buyNow">Buy Now</button>
+        </div>
+
+        <p class="seller">Ships from: <b>Fashion.com</b></p>
+        <p class="seller">Sold by: <b>Fashion.com</b></p>
+        <p class="returns">Returns: <b>30-day refund / replacement</b></p>
+        <p class="secure">Payment: <b>Secure transaction</b></p>
+        <p class="gift">Add a gift receipt for easy returns</p>
+      </div>
+    </div>
+
+    <script src="product-detail.js"></script>
+  </body>
+</html>

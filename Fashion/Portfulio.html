@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Best Seller</title>
+    <link rel="stylesheet" href="Portfulio.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="navbr">
+        <div class="icon">
+          <h1 class="logo">Fashion</h1>
+        </div>
+        <div class="menu">
+          <ul>
+            <li><a href="Loading.html">Home</a></li>
+            <li><a href="Portfulio.html">Best Seller</a></li>
+            <li><a href="giftcard.html">Gift Card</a></li>
+            <li><a href="shop.html">Product</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container">
+        <div class="controls">
+          <input id="search" type="search" placeholder="Search products..." />
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+          </select>
+          <select id="sortSelect">
+            <option value="bestseller">Best Seller (BSR)</option>
+            <option value="rating">Top Rated</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+            <option value="sales">Most Sold</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container">
+        <div id="productGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 Fashion.com | All rights reserved</small>
+    </footer>
+
+    <script src="bestsell.js"></script>
+  </body>
+</html>
